@@ -48,4 +48,4 @@ let g:lightline#colorscheme#chad46_obsidian_ember#palette.inactive = {
 \ 'right': [['#d3d3d3', '#2c2c2c', 252, 236], ['#d3d3d3', '#2c2c2c', 252, 236]],
 \ 'middle': [['#d3d3d3', '#2c2c2c', 252, 236]]
 \ }
-" synced: 9119d25c7f2a4e67
+" synced: a072c1f44397a9f2

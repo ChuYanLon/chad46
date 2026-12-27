@@ -44,4 +44,4 @@ let g:airline#themes#chad46_material_lighter#palette.accents = {
 function! airline#themes#chad46_material_lighter#apply()
   let g:airline#themes#chad46_material_lighter#palette = g:airline#themes#chad46_material_lighter#palette
 endfunction
-" synced: 44c10811864611f2
+" synced: 6a3df3b555b65be4

@@ -44,4 +44,4 @@ let g:airline#themes#chad46_material_deep_ocean#palette.accents = {
 function! airline#themes#chad46_material_deep_ocean#apply()
   let g:airline#themes#chad46_material_deep_ocean#palette = g:airline#themes#chad46_material_deep_ocean#palette
 endfunction
-" synced: 14908e57d2bd3177
+" synced: a410349dfddbff83

@@ -48,4 +48,4 @@ let g:lightline#colorscheme#chad46_material_lighter#palette.inactive = {
 \ 'right': [['#435862', '#EBEBEB', 240, 255], ['#435862', '#EBEBEB', 240, 255]],
 \ 'middle': [['#435862', '#EBEBEB', 240, 255]]
 \ }
-" synced: 44c10811864611f2
+" synced: 6a3df3b555b65be4
