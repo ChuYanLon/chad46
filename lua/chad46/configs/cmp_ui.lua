@@ -1,57 +1,17 @@
-local cmp_ui = require("nvconfig").ui.cmp
-local cmp_style = cmp_ui.style
-local format_color = require "nvchad.cmp.format"
 
-local atom_styled = cmp_style == "atom" or cmp_style == "atom_colored"
-local fields = (atom_styled or cmp_ui.icons_left) and { "kind", "abbr", "menu" } or { "abbr", "kind", "menu" }
-
-local M = {
-  formatting = {
-    format = function(entry, item)
-require "chad46.configs.lspkind"
-      local icon = icons[item.kind] or ""
-      local kind = item.kind or ""
-
-      if atom_styled then
-        item.menu = kind
-        item.menu_hl_group = "LineNr"
-        item.kind = " " .. icon .. " "
-      elseif cmp_ui.icons_left then
-        item.menu = kind
-        item.menu_hl_group = "CmpItemKind" .. kind
-        item.kind = icon
-      else
-        item.kind = " " .. icon .. " " .. kind
-        item.menu_hl_group = "comment"
-      end
-
-      if kind == "Color" and cmp_ui.format_colors.lsp then
-        format_color.lsp(entry, item, (not (atom_styled or cmp_ui.icons_left) and kind) or "")
-      end
-
-      if #item.abbr > cmp_ui.abbr_maxwidth then
-        item.abbr = string.sub(item.abbr, 1, cmp_ui.abbr_maxwidth) .. "…"
-      end
-
-      return item
-    end,
-
-    fields = fields,
-  },
-
-  window = {
-    completion = {
-      scrollbar = false,
-      side_padding = atom_styled and 0 or 1,
-      winhighlight = "Normal:CmpPmenu,CursorLine:CmpSel,Search:None,FloatBorder:CmpBorder",
-      border = atom_styled and "none" or "single",
-    },
-
-    documentation = {
-      border = "single",
-      winhighlight = "Normal:CmpDoc,FloatBorder:CmpDocBorder",
-    },
-  },
-}
-
-return M
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+ "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html>
+  <head>
+    <title>503 Backend.max_conn reached</title>
+  </head>
+  <body>
+    <h1>Error 503 Backend.max_conn reached</h1>
+    <p>Backend.max_conn reached</p>
+    <h3>Error 54113</h3>
+    <p>Details: cache-hhr-khhr2060046-HHR 1798342831 3793364969</p>
+    <hr>
+    <p>Varnish cache server</p>
+  </body>
+</html>

@@ -1,97 +1,17 @@
-local colors = require("base46").get_theme_tb "base_30"
 
-local config = require "nvconfig"
-
-local highlights = {
-  Tabline = { bg = colors.black2 },
-
-  TbFill = {
-    bg = colors.black2,
-  },
-
-  TbBufOn = {
-    fg = colors.white,
-    bg = colors.black,
-  },
-
-  TbBufOff = {
-    fg = colors.light_grey,
-    bg = colors.black2,
-  },
-
-  TbBufOnModified = {
-    fg = colors.green,
-    bg = colors.black,
-  },
-
-  TbBufOffModified = {
-    fg = colors.red,
-    bg = colors.black2,
-  },
-
-  TbBufOnClose = {
-    fg = colors.red,
-    bg = colors.black,
-  },
-
-  TbBufOffClose = {
-    fg = colors.light_grey,
-    bg = colors.black2,
-  },
-
-  TbTabNewBtn = {
-    fg = colors.white,
-    bg = colors.one_bg2,
-  },
-
-  TbTabOn = {
-    fg = colors.red,
-    bg = colors.black,
-  },
-
-  TbTabOff = {
-    fg = colors.white,
-    bg = colors.black2,
-  },
-
-  TbTabCloseBtn = {
-    fg = colors.black,
-    bg = colors.nord_blue,
-  },
-
-  TBTabTitle = {
-    fg = colors.black,
-    bg = colors.blue,
-  },
-
-  TbThemeToggleBtn = {
-    bold = true,
-    fg = colors.white,
-    bg = colors.one_bg3,
-  },
-
-  TbCloseAllBufsBtn = {
-    bold = true,
-    bg = colors.red,
-    fg = colors.black,
-  },
-}
-
-local hlgroups_glassy = {
-  "Tabline",
-  "TbFill",
-  "TbBufOn",
-  "TbBufOff",
-  "TbBufOnClose",
-  "TbBufOffClose",
-  "TbBufOnModified",
-  "TbBufOffModified",
-}
-
-if config.base46.transparency then
-  for _, val in ipairs(hlgroups_glassy) do
-    highlights[val].bg = "NONE"
-  end
-end
-
-return highlights
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+ "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html>
+  <head>
+    <title>503 Backend.max_conn reached</title>
+  </head>
+  <body>
+    <h1>Error 503 Backend.max_conn reached</h1>
+    <p>Backend.max_conn reached</p>
+    <h3>Error 54113</h3>
+    <p>Details: cache-bur-kbur8200051-BUR 1798342826 312899430</p>
+    <hr>
+    <p>Varnish cache server</p>
+  </body>
+</html>

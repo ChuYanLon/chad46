@@ -1,15 +1,17 @@
-local colors = require("base46").get_theme_tb "base_30"
 
-local highligths = {
-  GitSignsAdd = { fg = colors.green },
-  GitSignsChange = { fg = colors.blue },
-  GitSignsDelete = { fg = colors.red },
-  GitSignsAddNr = { fg = colors.green },
-  GitSignsChangeNr = { fg = colors.blue },
-  GitSignsDeleteNr = { fg = colors.red },
-  GitSignsAddLn = { fg = colors.green },
-  GitSignsDeleteLn = { fg = colors.red },
-  GitSignsCurrentLineBlame = { fg = colors.grey_fg },
-}
-
-return highligths
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+ "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html>
+  <head>
+    <title>503 Backend.max_conn reached</title>
+  </head>
+  <body>
+    <h1>Error 503 Backend.max_conn reached</h1>
+    <p>Backend.max_conn reached</p>
+    <h3>Error 54113</h3>
+    <p>Details: cache-bur-kbur8200155-BUR 1798342821 3107389367</p>
+    <hr>
+    <p>Varnish cache server</p>
+  </body>
+</html>

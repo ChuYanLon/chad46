@@ -48,4 +48,4 @@ let g:lightline#colorscheme#chad46_darcula_dark#palette.inactive = {
 \ 'right': [['#eeeeee', '#393939', 255, 237], ['#eeeeee', '#393939', 255, 237]],
 \ 'middle': [['#eeeeee', '#393939', 255, 237]]
 \ }
-" synced: ac1af1b3b271df6d
+" synced: 6ab874f335e5d480

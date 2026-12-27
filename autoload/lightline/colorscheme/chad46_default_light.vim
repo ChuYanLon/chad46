@@ -48,4 +48,4 @@ let g:lightline#colorscheme#chad46_default_light#palette.inactive = {
 \ 'right': [['#181818', '#e0e0e0', 234, 254], ['#181818', '#e0e0e0', 234, 254]],
 \ 'middle': [['#181818', '#e0e0e0', 234, 254]]
 \ }
-" synced: f276bc1bb34cdb2e
+" synced: 40c92f771f4b8777
