@@ -1,17 +1,47 @@
+local M = {}
+local ui = require("nvconfig").ui.cmp
+local atom_styled = ui.style == "atom" or ui.style == "atom_colored"
 
-<?xml version="1.0" encoding="utf-8"?>
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
- "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
-<html>
-  <head>
-    <title>503 Backend.max_conn reached</title>
-  </head>
-  <body>
-    <h1>Error 503 Backend.max_conn reached</h1>
-    <p>Backend.max_conn reached</p>
-    <h3>Error 54113</h3>
-    <p>Details: cache-bur-kbur8200162-BUR 1798342831 3415370110</p>
-    <hr>
-    <p>Varnish cache server</p>
-  </body>
-</html>
+local menu_cols
+if atom_styled or ui.icons_left then
+  menu_cols = { { "kind_icon" }, { "label" }, { "kind" } }
+else
+  menu_cols = { { "label" }, { "kind_icon" }, { "kind" } }
+end
+
+M.components = {
+  kind_icon = {
+    text = function(ctx)
+require "chad46.configs.lspkind"
+      local icon = (icons[ctx.kind] or "󰈚")
+
+      if atom_styled then
+        icon = " " .. icon .. " "
+      end
+
+      return icon
+    end,
+  },
+
+  label = {
+    width = { fill = true, max = ui.abbr_maxwidth },
+  },
+
+  kind = {
+    highlight = function(ctx)
+      return atom_styled and "comment" or ctx.kind_hl
+    end,
+  },
+}
+
+M.menu = {
+  scrollbar = false,
+  border = atom_styled and "none" or "single",
+  draw = {
+    padding = { atom_styled and 0 or 1, 1 },
+    columns = menu_cols,
+    components = M.components,
+  },
+}
+
+return M
