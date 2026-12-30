@@ -48,4 +48,4 @@ let g:lightline#colorscheme#chad46_gruvbox_light#palette.inactive = {
 \ 'right': [['#504945', '#e5d8af', 239, 187], ['#504945', '#e5d8af', 239, 187]],
 \ 'middle': [['#504945', '#e5d8af', 239, 187]]
 \ }
-" synced: e217e0688a221fa9
+" synced: 3f9b93fd0cf1422e

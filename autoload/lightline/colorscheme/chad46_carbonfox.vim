@@ -48,4 +48,4 @@ let g:lightline#colorscheme#chad46_carbonfox#palette.inactive = {
 \ 'right': [['#dfdfe0', '#242424', 254, 235], ['#dfdfe0', '#242424', 254, 235]],
 \ 'middle': [['#dfdfe0', '#242424', 254, 235]]
 \ }
-" synced: 96c94f5fcbb6ce29
+" synced: 2fbd903d5450ef83

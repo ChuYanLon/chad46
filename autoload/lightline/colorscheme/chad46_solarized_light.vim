@@ -48,4 +48,4 @@ let g:lightline#colorscheme#chad46_solarized_light#palette.inactive = {
 \ 'right': [['#002b36', '#e8dfc9', 234, 253], ['#002b36', '#e8dfc9', 234, 253]],
 \ 'middle': [['#002b36', '#e8dfc9', 234, 253]]
 \ }
-" synced: 7eb7e6ea0f0c489a
+" synced: 185b841ae8175d33

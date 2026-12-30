@@ -48,4 +48,4 @@ let g:lightline#colorscheme#chad46_penumbra_light#palette.inactive = {
 \ 'right': [['#3E4044', '#F2E6D4', 238, 224], ['#3E4044', '#F2E6D4', 238, 224]],
 \ 'middle': [['#3E4044', '#F2E6D4', 238, 224]]
 \ }
-" synced: 6d8a9d566831a929
+" synced: a01a3bd66137e8d3

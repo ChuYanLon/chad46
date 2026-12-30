@@ -48,4 +48,4 @@ let g:lightline#colorscheme#chad46_jellybeans#palette.inactive = {
 \ 'right': [['#e8e8d3', '#252525', 254, 235], ['#e8e8d3', '#252525', 254, 235]],
 \ 'middle': [['#e8e8d3', '#252525', 254, 235]]
 \ }
-" synced: 6644ed537925977b
+" synced: 922ff2f3eeac0e1e

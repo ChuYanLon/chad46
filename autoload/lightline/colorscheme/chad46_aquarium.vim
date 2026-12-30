@@ -48,4 +48,4 @@ let g:lightline#colorscheme#chad46_aquarium#palette.inactive = {
 \ 'right': [['#ced4df', '#2a2a34', 188, 236], ['#ced4df', '#2a2a34', 188, 236]],
 \ 'middle': [['#ced4df', '#2a2a34', 188, 236]]
 \ }
-" synced: 0471b5ba9db3b807
+" synced: 5f6b0cee8d1867b9

@@ -48,4 +48,4 @@ let g:lightline#colorscheme#chad46_espresso#palette.inactive = {
 \ 'right': [['#d9d9d9', '#242424', 253, 235], ['#d9d9d9', '#242424', 253, 235]],
 \ 'middle': [['#d9d9d9', '#242424', 253, 235]]
 \ }
-" synced: 99f1850f1581c28c
+" synced: 51684b0c6fb85ac7

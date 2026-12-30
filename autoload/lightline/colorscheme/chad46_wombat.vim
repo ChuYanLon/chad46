@@ -48,4 +48,4 @@ let g:lightline#colorscheme#chad46_wombat#palette.inactive = {
 \ 'right': [['#e4e0d7', '#333333', 253, 236], ['#e4e0d7', '#333333', 253, 236]],
 \ 'middle': [['#e4e0d7', '#333333', 253, 236]]
 \ }
-" synced: d0b6cd0fdbb5bfb5
+" synced: c56b95f38540605b

@@ -48,4 +48,4 @@ let g:lightline#colorscheme#chad46_slatewave#palette.inactive = {
 \ 'right': [['#e2e8f0', '#323843', 254, 237], ['#e2e8f0', '#323843', 254, 237]],
 \ 'middle': [['#e2e8f0', '#323843', 254, 237]]
 \ }
-" synced: b227818acbccfde5
+" synced: fce5f967318cf0f9

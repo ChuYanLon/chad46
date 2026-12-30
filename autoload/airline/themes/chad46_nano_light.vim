@@ -44,4 +44,4 @@ let g:airline#themes#chad46_nano_light#palette.accents = {
 function! airline#themes#chad46_nano_light#apply()
   let g:airline#themes#chad46_nano_light#palette = g:airline#themes#chad46_nano_light#palette
 endfunction
-" synced: 904f18671808e8c0
+" synced: 330fbb5ea2a4ca89

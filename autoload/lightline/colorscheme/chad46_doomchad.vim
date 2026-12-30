@@ -48,4 +48,4 @@ let g:lightline#colorscheme#chad46_doomchad#palette.inactive = {
 \ 'right': [['#bbc2cf', '#32363e', 251, 237], ['#bbc2cf', '#32363e', 251, 237]],
 \ 'middle': [['#bbc2cf', '#32363e', 251, 237]]
 \ }
-" synced: 9362dca7012a51cc
+" synced: f0b4e045c5e20fb0

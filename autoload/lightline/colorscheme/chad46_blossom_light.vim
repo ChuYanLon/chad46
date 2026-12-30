@@ -48,4 +48,4 @@ let g:lightline#colorscheme#chad46_blossom_light#palette.inactive = {
 \ 'right': [['#695d57', '#d0c9c6', 59, 251], ['#695d57', '#d0c9c6', 59, 251]],
 \ 'middle': [['#695d57', '#d0c9c6', 59, 251]]
 \ }
-" synced: 9d6e540bd025e3ef
+" synced: dba2c738558c5dd9

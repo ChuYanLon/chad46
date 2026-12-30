@@ -48,4 +48,4 @@ let g:lightline#colorscheme#chad46_starlight#palette.inactive = {
 \ 'right': [['#E6E6E6', '#323232', 254, 236], ['#E6E6E6', '#323232', 254, 236]],
 \ 'middle': [['#E6E6E6', '#323232', 254, 236]]
 \ }
-" synced: c8a2bcd70b69c406
+" synced: e69ec9728a8c7de9

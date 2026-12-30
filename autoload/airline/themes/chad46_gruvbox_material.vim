@@ -44,4 +44,4 @@ let g:airline#themes#chad46_gruvbox_material#palette.accents = {
 function! airline#themes#chad46_gruvbox_material#apply()
   let g:airline#themes#chad46_gruvbox_material#palette = g:airline#themes#chad46_gruvbox_material#palette
 endfunction
-" synced: 57d4d13379d44a6e
+" synced: da12eb829c05108c

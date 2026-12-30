@@ -48,4 +48,4 @@ let g:lightline#colorscheme#chad46_rosepine#palette.inactive = {
 \ 'right': [['#e0def4', '#262431', 189, 235], ['#e0def4', '#262431', 189, 235]],
 \ 'middle': [['#e0def4', '#262431', 189, 235]]
 \ }
-" synced: 490425f53d5dff4d
+" synced: 3e806be030c8a416

@@ -1,17 +1,129 @@
+local colors = require("base46").get_theme_tb "base_30"
 
-<?xml version="1.0" encoding="utf-8"?>
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
- "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
-<html>
-  <head>
-    <title>503 Backend.max_conn reached</title>
-  </head>
-  <body>
-    <h1>Error 503 Backend.max_conn reached</h1>
-    <p>Backend.max_conn reached</p>
-    <h3>Error 54113</h3>
-    <p>Details: cache-bur-kbur8200065-BUR 1798342819 3696002233</p>
-    <hr>
-    <p>Varnish cache server</p>
-  </body>
-</html>
+return {
+
+  BufferLineBackground = {
+    fg = colors.light_grey,
+    bg = colors.black2,
+  },
+
+  BufferlineIndicatorVisible = {
+    fg = colors.black2,
+    bg = colors.black2,
+  },
+
+  -- buffers
+  BufferLineBufferSelected = {
+    fg = colors.white,
+    bg = colors.black,
+  },
+
+  BufferLineBufferVisible = {
+    fg = colors.light_grey,
+    bg = colors.black2,
+  },
+
+  -- for diagnostics = "nvim_lsp"
+  BufferLineError = {
+    fg = colors.light_grey,
+    bg = colors.black2,
+  },
+  BufferLineErrorDiagnostic = {
+    fg = colors.light_grey,
+    bg = colors.black2,
+  },
+
+  -- close buttons
+  BufferLineCloseButton = {
+    fg = colors.light_grey,
+    bg = colors.black2,
+  },
+  BufferLineCloseButtonVisible = {
+    fg = colors.light_grey,
+    bg = colors.black2,
+  },
+  BufferLineCloseButtonSelected = {
+    fg = colors.red,
+    bg = colors.black,
+  },
+  BufferLineFill = {
+    fg = colors.grey_fg,
+    bg = colors.black2,
+  },
+  BufferlineIndicatorSelected = {
+    fg = colors.black,
+    bg = colors.black,
+  },
+
+  -- modified
+  BufferLineModified = {
+    fg = colors.red,
+    bg = colors.black2,
+  },
+  BufferLineModifiedVisible = {
+    fg = colors.red,
+    bg = colors.black2,
+  },
+  BufferLineModifiedSelected = {
+    fg = colors.green,
+    bg = colors.black,
+  },
+
+  -- separators
+  BufferLineSeparator = {
+    fg = colors.black2,
+    bg = colors.black2,
+  },
+  BufferLineSeparatorVisible = {
+    fg = colors.black2,
+    bg = colors.black2,
+  },
+  BufferLineSeparatorSelected = {
+    fg = colors.black2,
+    bg = colors.black2,
+  },
+
+  -- tabs
+  BufferLineTab = {
+    fg = colors.light_grey,
+    bg = colors.one_bg3,
+  },
+  BufferLineTabSelected = {
+    fg = colors.black2,
+    bg = colors.nord_blue,
+  },
+  BufferLineTabClose = {
+    fg = colors.red,
+    bg = colors.black,
+  },
+
+  BufferLineDevIconDefaultSelected = {
+    bg = "none",
+  },
+
+  BufferLineDevIconDefaultInactive = {
+    bg = "none",
+  },
+
+  BufferLineDuplicate = {
+    fg = "NONE",
+    bg = colors.black2,
+  },
+  BufferLineDuplicateSelected = {
+    fg = colors.red,
+    bg = colors.black,
+  },
+  BufferLineDuplicateVisible = {
+    fg = colors.blue,
+    bg = colors.black2,
+  },
+
+  -- custom area
+  BufferLineRightCustomAreaText1 = {
+    fg = colors.white,
+  },
+
+  BufferLineRightCustomAreaText2 = {
+    fg = colors.red,
+  },
+}

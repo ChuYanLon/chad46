@@ -44,4 +44,4 @@ let g:airline#themes#chad46_slatewave#palette.accents = {
 function! airline#themes#chad46_slatewave#apply()
   let g:airline#themes#chad46_slatewave#palette = g:airline#themes#chad46_slatewave#palette
 endfunction
-" synced: b227818acbccfde5
+" synced: fce5f967318cf0f9

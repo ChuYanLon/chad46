@@ -48,4 +48,4 @@ let g:lightline#colorscheme#chad46_onenord#palette.inactive = {
 \ 'right': [['#D8DEE9', '#343a46', 254, 237], ['#D8DEE9', '#343a46', 254, 237]],
 \ 'middle': [['#D8DEE9', '#343a46', 254, 237]]
 \ }
-" synced: 1b2c0eb296207b5b
+" synced: 8a146b2ab00f3a2a

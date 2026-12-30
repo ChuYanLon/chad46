@@ -1,17 +1,22 @@
+local colors = require("base46").get_theme_tb "base_30"
 
-<?xml version="1.0" encoding="utf-8"?>
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
- "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
-<html>
-  <head>
-    <title>503 Backend.max_conn reached</title>
-  </head>
-  <body>
-    <h1>Error 503 Backend.max_conn reached</h1>
-    <p>Backend.max_conn reached</p>
-    <h3>Error 54113</h3>
-    <p>Details: cache-hhr-khhr2060040-HHR 1798342823 1406481261</p>
-    <hr>
-    <p>Varnish cache server</p>
-  </body>
-</html>
+local highlights = {
+  NeotestPassed = { fg = colors.green },
+  NeotestRunning = { fg = colors.yellow },
+  NeotestFailed = { fg = colors.red },
+  NeotestSkipped = { fg = colors.blue },
+  NeotestTest = { fg = colors.grey_fg },
+  NeotestNamespace = { fg = colors.vibrant_green },
+  NeotestFocused = { fg = colors.yellow },
+  NeotestFile = { fg = colors.cyan },
+  NeotestDir = { fg = colors.blue },
+  NeotestBorder = { fg = colors.blue },
+  NeotestIndent = { fg = colors.grey_fg2 },
+  NeotestExpandMarker = { fg = colors.grey_fg2 },
+  NeotestAdapterName = { fg = colors.purple, bold = true },
+  NeotestWinSelect = { fg = colors.blue },
+  NeotestMarked = { fg = colors.blue },
+  NeotestTarget = { fg = colors.blue },
+}
+
+return highlights
