@@ -1,20 +1,40 @@
 return function(config)
   local sep_style = config.separator_style or "default"
 
-  <?xml version="1.0" encoding="utf-8"?>
-  <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
-   "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
-  <html>
-    <head>
-      <title>503 Backend.max_conn reached</title>
-    </head>
-    <body>
-      <h1>Error 503 Backend.max_conn reached</h1>
-      <p>Backend.max_conn reached</p>
-      <h3>Error 54113</h3>
-      <p>Details: cache-bur-kbur8200048-BUR 1798342830 3042127705</p>
-      <hr>
-      <p>Varnish cache server</p>
-    </body>
-  </html>
+  local utils = require("chad46.adapters.nvchad_stl.utils")
+  local M = {}
+  
+  M.mode = function()
+    if not utils.is_activewin() then
+      return ""
+    end
+  
+    local modes = utils.modes
+    local m = vim.api.nvim_get_mode().mode
+  
+    return "%#St_Mode#  " .. modes[m][1] .. " "
+  end
+  
+  M.file = function()
+    local x = utils.file()
+    local name = " " .. x[2] .. " "
+    return "%#StText# " .. x[1] .. name
+  end
+  
+  M.git = utils.git
+  M.lsp_msg = utils.lsp_msg
+  M.diagnostics = utils.diagnostics
+  M.lsp = utils.lsp
+  M.cursor = "%#StText# Ln %l, Col %v  "
+  M["%="] = "%="
+  
+  M.cwd = function()
+    local name = vim.uv.cwd()
+    name = "%#st_mode# 󰉖 " .. (name:match "([^/\\]+)[/\\]*$" or name) .. " "
+    return (vim.o.columns > 85 and name) or ""
+  end
+  
+  return function()
+    return utils.generate("vscode", M, config)
+  end
 end

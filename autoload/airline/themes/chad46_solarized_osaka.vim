@@ -44,4 +44,4 @@ let g:airline#themes#chad46_solarized_osaka#palette.accents = {
 function! airline#themes#chad46_solarized_osaka#apply()
   let g:airline#themes#chad46_solarized_osaka#palette = g:airline#themes#chad46_solarized_osaka#palette
 endfunction
-" synced: b557e153ffcfe7cd
+" synced: 07f0f833970e3e83

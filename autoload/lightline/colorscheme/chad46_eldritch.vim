@@ -48,4 +48,4 @@ let g:lightline#colorscheme#chad46_eldritch#palette.inactive = {
 \ 'right': [['#EBFAFA', '#292D48', 255, 236], ['#EBFAFA', '#292D48', 255, 236]],
 \ 'middle': [['#EBFAFA', '#292D48', 255, 236]]
 \ }
-" synced: 707b7160dfdf6598
+" synced: f6f2ca6be488f94a

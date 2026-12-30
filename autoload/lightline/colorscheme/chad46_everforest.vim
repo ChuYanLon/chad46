@@ -48,4 +48,4 @@ let g:lightline#colorscheme#chad46_everforest#palette.inactive = {
 \ 'right': [['#D3C6AA', '#363e44', 187, 237], ['#D3C6AA', '#363e44', 187, 237]],
 \ 'middle': [['#D3C6AA', '#363e44', 187, 237]]
 \ }
-" synced: a8b421426db19893
+" synced: bd05dd9e4f81281b

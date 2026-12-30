@@ -48,4 +48,4 @@ let g:lightline#colorscheme#chad46_flexoki#palette.inactive = {
 \ 'right': [['#CECDC3', '#292626', 251, 235], ['#CECDC3', '#292626', 251, 235]],
 \ 'middle': [['#CECDC3', '#292626', 251, 235]]
 \ }
-" synced: e4162cb17633f988
+" synced: ec5b29ea6ee636b2

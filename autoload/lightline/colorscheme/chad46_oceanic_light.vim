@@ -48,4 +48,4 @@ let g:lightline#colorscheme#chad46_oceanic_light#palette.inactive = {
 \ 'right': [['#26292f', '#cbd1dc', 235, 252], ['#26292f', '#cbd1dc', 235, 252]],
 \ 'middle': [['#26292f', '#cbd1dc', 235, 252]]
 \ }
-" synced: 1cd5dab3cfbf2df3
+" synced: 4ef97defbd7e13a1

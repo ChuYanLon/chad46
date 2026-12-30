@@ -48,4 +48,4 @@ let g:lightline#colorscheme#chad46_pastelbeans#palette.inactive = {
 \ 'right': [['#e8e8d3', '#252525', 254, 235], ['#e8e8d3', '#252525', 254, 235]],
 \ 'middle': [['#e8e8d3', '#252525', 254, 235]]
 \ }
-" synced: 9a8256cbdec66808
+" synced: d9aa484a9cc44278

@@ -48,4 +48,4 @@ let g:lightline#colorscheme#chad46_oxocarbon#palette.inactive = {
 \ 'right': [['#f2f4f8', '#2a2a2a', 255, 235], ['#f2f4f8', '#2a2a2a', 255, 235]],
 \ 'middle': [['#f2f4f8', '#2a2a2a', 255, 235]]
 \ }
-" synced: 454eed4be42a3001
+" synced: 9f55f1775039dd0e

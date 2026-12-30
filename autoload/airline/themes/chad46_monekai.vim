@@ -44,4 +44,4 @@ let g:airline#themes#chad46_monekai#palette.accents = {
 function! airline#themes#chad46_monekai#apply()
   let g:airline#themes#chad46_monekai#palette = g:airline#themes#chad46_monekai#palette
 endfunction
-" synced: 7716e771d139d11f
+" synced: 9f1a4d9b8e39670d

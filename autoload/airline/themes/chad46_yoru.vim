@@ -44,4 +44,4 @@ let g:airline#themes#chad46_yoru#palette.accents = {
 function! airline#themes#chad46_yoru#apply()
   let g:airline#themes#chad46_yoru#palette = g:airline#themes#chad46_yoru#palette
 endfunction
-" synced: c5d70299f82c05e5
+" synced: 0c25fbacb4bd9e64

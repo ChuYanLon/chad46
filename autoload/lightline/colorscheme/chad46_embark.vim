@@ -48,4 +48,4 @@ let g:lightline#colorscheme#chad46_embark#palette.inactive = {
 \ 'right': [['#cbe3e7', '#282643', 253, 236], ['#cbe3e7', '#282643', 253, 236]],
 \ 'middle': [['#cbe3e7', '#282643', 253, 236]]
 \ }
-" synced: f0bade198fe4ff54
+" synced: 1095f7b7650ef658

@@ -48,4 +48,4 @@ let g:lightline#colorscheme#chad46_rosepine_dawn#palette.inactive = {
 \ 'right': [['#575279', '#EADCCF', 60, 253], ['#575279', '#EADCCF', 60, 253]],
 \ 'middle': [['#575279', '#EADCCF', 60, 253]]
 \ }
-" synced: 5337a7eee5109bb0
+" synced: b394e4326bd83be8

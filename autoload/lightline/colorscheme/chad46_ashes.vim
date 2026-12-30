@@ -48,4 +48,4 @@ let g:lightline#colorscheme#chad46_ashes#palette.inactive = {
 \ 'right': [['#c7ccd1', '#272b2e', 252, 235], ['#c7ccd1', '#272b2e', 252, 235]],
 \ 'middle': [['#c7ccd1', '#272b2e', 252, 235]]
 \ }
-" synced: 2ffede63b58e2c7e
+" synced: 7fde705b1c7c85fd

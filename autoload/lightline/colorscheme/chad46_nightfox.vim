@@ -48,4 +48,4 @@ let g:lightline#colorscheme#chad46_nightfox#palette.inactive = {
 \ 'right': [['#cdcecf', '#252f3c', 252, 236], ['#cdcecf', '#252f3c', 252, 236]],
 \ 'middle': [['#cdcecf', '#252f3c', 252, 236]]
 \ }
-" synced: 543496d1b3a018ac
+" synced: 2c53281a7f1e293a

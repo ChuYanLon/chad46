@@ -1,17 +1,15 @@
+local colors = require("base46").get_theme_tb "base_30"
+local opts = require("nvconfig").base46
 
-<?xml version="1.0" encoding="utf-8"?>
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
- "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
-<html>
-  <head>
-    <title>503 Backend.max_conn reached</title>
-  </head>
-  <body>
-    <h1>Error 503 Backend.max_conn reached</h1>
-    <p>Backend.max_conn reached</p>
-    <h3>Error 54113</h3>
-    <p>Details: cache-bur-kbur8200052-BUR 1798342818 1071740608</p>
-    <hr>
-    <p>Varnish cache server</p>
-  </body>
-</html>
+local hl = {
+  IblIndent = { fg = colors.line },
+  IblScope = { fg = colors.grey },
+}
+
+local scopehl = opts.transparency and { underline = true } or { bg = colors.black2 }
+
+for i = 1, 7, 1 do
+  hl["@ibl.scope.underline." .. i] = scopehl
+end
+
+return hl

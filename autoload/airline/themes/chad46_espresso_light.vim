@@ -44,4 +44,4 @@ let g:airline#themes#chad46_espresso_light#palette.accents = {
 function! airline#themes#chad46_espresso_light#apply()
   let g:airline#themes#chad46_espresso_light#palette = g:airline#themes#chad46_espresso_light#palette
 endfunction
-" synced: b937357699166570
+" synced: b29465eb206bdd98

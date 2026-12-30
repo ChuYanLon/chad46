@@ -44,4 +44,4 @@ let g:airline#themes#chad46_embark#palette.accents = {
 function! airline#themes#chad46_embark#apply()
   let g:airline#themes#chad46_embark#palette = g:airline#themes#chad46_embark#palette
 endfunction
-" synced: f0bade198fe4ff54
+" synced: 1095f7b7650ef658

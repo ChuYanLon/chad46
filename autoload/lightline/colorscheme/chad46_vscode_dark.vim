@@ -48,4 +48,4 @@ let g:lightline#colorscheme#chad46_vscode_dark#palette.inactive = {
 \ 'right': [['#dee1e6', '#282828', 254, 235], ['#dee1e6', '#282828', 254, 235]],
 \ 'middle': [['#dee1e6', '#282828', 254, 235]]
 \ }
-" synced: fec6b7a8a06bdf32
+" synced: 28fd892c301881c0
